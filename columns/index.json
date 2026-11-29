@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-household-partner-roommate-child-transmission",
+      "title": "제주 편평사마귀, 함께 사는 연인·룸메이트·아이에게도 옮을 수 있나요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀가 연인·부부, 룸메이트, 아이와 부모처럼 한 공간에서 지내는 사람 사이에 옮겨 가는 길을 관계별로 나눠 살폈습니다. 면도기·화장도구·베개를 나눠 쓸 때 조심할 점과, 집 안 여러 명에게 생겼을 때 진료를 받는 순서를 정리했습니다.",
+      "image": "assets/images/doctor-lee.jpg",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
+    },
+    {
       "slug": "flat-wart-picking-tweezers-self-removal",
       "title": "제주 편평사마귀, 손톱으로 뜯거나 족집게로 떼어 내면 어떤 일이 생길 수 있나요?",
       "category": "편평사마귀",
