@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "many-flat-warts-staged-acupuncture-treatment-order-interval",
+      "title": "제주 편평사마귀가 수십 개로 늘었다면, 열을 쓰지 않는 침 치료는 어떤 순서와 간격으로 나눠 진행하나요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀가 얼굴과 목에 수십 개로 늘어났을 때 침 치료를 회차로 나누는 이유와 부위별 우선순위, 회차 사이 간격을 정하는 기준, 관찰할 점, 치료 중 새로 올라오는 돌기를 다루는 방법을 정리했습니다.",
+      "image": "assets/images/doctor-lee.jpg",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07"
+    },
+    {
       "slug": "arm-leg-flat-wart-shaving-epilator-waxing-hair-follicle",
       "title": "제주 팔·다리 편평사마귀, 면도기·제모기·왁싱 뒤 털 자리를 따라 늘어나 보이는 이유는?",
       "category": "편평사마귀",
