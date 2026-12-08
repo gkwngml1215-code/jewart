@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "cheek-flat-wart-mask-pillow-phone-chin-resting",
+      "title": "제주 볼·광대 편평사마귀, 마스크·베개·휴대폰·턱 괴기가 번짐에 영향을 줄까요?",
+      "category": "편평사마귀",
+      "cardSummary": "마스크 습기와 테두리 마찰, 한쪽으로 누워 자는 습관, 통화할 때 닿는 휴대폰 화면, 턱 괴기처럼 볼과 광대에 반복해서 닿는 것들이 편평사마귀 번짐과 어떤 관계가 있는지, 침 치료 기간에는 무엇을 조심하는지 정리했습니다.",
+      "image": "assets/images/doctor-lee.jpg",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09"
+    },
+    {
       "slug": "many-flat-warts-staged-acupuncture-treatment-order-interval",
       "title": "제주 편평사마귀가 수십 개로 늘었다면, 열을 쓰지 않는 침 치료는 어떤 순서와 간격으로 나눠 진행하나요?",
       "category": "편평사마귀",
