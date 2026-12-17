@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-home-remedies-coix-tea-tree-vinegar-otc-cream",
+      "title": "제주 편평사마귀, 율무·티트리오일·사과식초나 약국 사마귀 연고를 발라도 될까요?",
+      "category": "편평사마귀",
+      "cardSummary": "율무차·율무 가루, 티트리오일, 사과식초, 마늘, 약국 사마귀 연고·패치 같은 자가 처치를 얼굴 편평사마귀에 써도 되는지, 얼굴 피부에 생길 수 있는 문제와 진료를 받는 편이 나은 때를 정리했습니다.",
+      "image": "assets/images/doctor-lee.jpg",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
       "slug": "nose-flat-wart-glasses-nose-pad-blowing-blackhead-squeezing",
       "title": "제주 코·콧볼 편평사마귀, 안경 코받침·코 풀기·블랙헤드 짜는 습관과 관련이 있을까요?",
       "category": "편평사마귀",
