@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "atopic-dermatitis-sensitive-skin-flat-wart-skin-barrier-acupuncture",
+      "title": "제주 편평사마귀, 아토피 피부염이나 민감·건조한 피부일 때 더 잘 번지고 피부장벽은 어떻게 지킬까요?",
+      "category": "편평사마귀",
+      "cardSummary": "아토피나 민감·건조한 피부는 겉층의 작은 틈과 잦은 긁기 때문에 편평사마귀가 번지기 쉬운 조건이 될 수 있습니다. 습진과의 구분, 연고 바르는 요령, 침 치료 전후 피부장벽 관리를 정리했습니다.",
+      "image": "assets/images/doctor-lee.jpg",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23"
+    },
+    {
       "slug": "flat-wart-vs-common-wart-plantar-wart-acupuncture-approach",
       "title": "제주 편평사마귀, 보통사마귀·발바닥 사마귀와 어떻게 다르고 침 치료 접근은 어떻게 달라지나요?",
       "category": "편평사마귀",
