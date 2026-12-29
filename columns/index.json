@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-first-visit-preparation-checklist",
+      "title": "제주 편평사마귀 첫 진료 전, 무엇을 준비해 가면 상담이 수월할까요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀 첫 진료 전에 챙기면 좋은 경과 사진, 화장·자외선차단제 정리, 복용 약과 피부질환 이력, 써 본 연고·민간요법 기록을 정리하고, 진료실에서 감별부터 침 치료 계획 설명까지 어떤 순서로 확인하는지 안내합니다.",
+      "image": "assets/images/doctor-lee.jpg",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30"
+    },
+    {
       "slug": "flat-wart-sudden-increase-weeks-autoinoculation-warning-signs",
       "title": "제주 편평사마귀, 한두 개였는데 한 달 사이 왜 갑자기 늘어날까요?",
       "category": "편평사마귀",
