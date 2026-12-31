@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "ear-behind-ear-flat-wart-earphones-mask-strap-glasses-temple",
+      "title": "제주 귀·귀 뒤 편평사마귀, 이어폰·마스크 끈·안경다리가 닿는 자리를 따라 번질 수 있나요?",
+      "category": "편평사마귀",
+      "cardSummary": "이어폰, 마스크 끈, 안경다리, 귀걸이와 머리카락이 매일 닿는 귓바퀴와 귀 뒤에서 편평사마귀가 왜 늘어날 수 있는지, 물건별 관리법과 열을 쓰지 않는 침 치료 중 주의점을 정리했습니다.",
+      "image": "assets/images/doctor-lee.jpg",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01"
+    },
+    {
       "slug": "flat-wart-first-visit-preparation-checklist",
       "title": "제주 편평사마귀 첫 진료 전, 무엇을 준비해 가면 상담이 수월할까요?",
       "category": "편평사마귀",
